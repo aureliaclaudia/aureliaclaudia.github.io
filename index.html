@@ -1,0 +1,1021 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aurelia Virgita Claudia — Portfolio</title>
+<meta name="description" content="Portfolio of Aurelia Virgita Claudia: philanthropy and impact investment, partnerships and resource mobilisation, research and insights, and speaking, advocacy and communications.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..700;1,6..72,300..700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config = { theme: { extend: {
+  colors: { ivory: '#FAF8F5', ink: '#1F2421', bronze: '#8C6D46', gold: '#C9A66B' },
+  fontFamily: { serif: ['Newsreader', 'Cormorant Garamond', 'Georgia', 'serif'], sans: ['Plus Jakarta Sans', 'system-ui', 'sans-serif'] }
+} } };
+</script>
+<style>
+  html { scroll-padding-top: 84px; }
+  body { background: #FAF8F5; color: #1F2421; }
+  ::selection { background: #8C6D4633; }
+  :focus-visible { outline: 2px solid #8C6D46; outline-offset: 3px; border-radius: 6px; }
+  .lbl { font-size: .72rem; letter-spacing: .16em; text-transform: uppercase; font-weight: 600; color: #8C6D46; }
+  .pill { display:inline-flex; align-items:center; font-size:.78rem; padding:.3rem .8rem; border-radius:999px; border:1px solid #e7e2da; background:#fff; color:#3a403c; }
+  .card { transition: box-shadow .35s ease, transform .35s ease, border-color .35s ease; }
+  .card:hover { box-shadow: 0 18px 40px -20px rgba(31,36,33,.25); transform: translateY(-3px); border-color: #d9cfbf; }
+  .filter-btn[aria-pressed="true"] { background:#1F2421; color:#FAF8F5; border-color:#1F2421; }
+  .btn-link { display:inline-flex; align-items:center; gap:.4rem; font-size:.85rem; font-weight:600; padding:.65rem 1.1rem; border-radius:999px; background:#1F2421; color:#FAF8F5; transition: background .2s; }
+  .btn-link:hover { background:#8C6D46; }
+  .btn-link.pending { background:transparent; color:#8a8f8b; border:1px dashed #cfc8bb; cursor:default; }
+  .btn-link.pending:hover { background:transparent; }
+  .img-ph { display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; gap:.35rem; min-height:11rem; padding:1rem; background:repeating-linear-gradient(135deg,#f4f0e9,#f4f0e9 10px,#f9f6f1 10px,#f9f6f1 20px); color:#8a8275; font-size:.75rem; border-radius:.75rem; }
+  .img-ph b { font-weight:600; color:#6d6556; word-break:break-all; }
+  /* Tables (case studies + article) */
+  .tbl-wrap { overflow-x:auto; margin:1.5rem 0; border:1px solid #ebe6dd; border-radius:1rem; background:#fff; }
+  .tbl-wrap table, table.data { width:100%; border-collapse:collapse; font-size:.88rem; line-height:1.55; min-width:560px; }
+  .tbl-wrap th, .tbl-wrap td, table.data th, table.data td { text-align:left; vertical-align:top; padding:.85rem 1rem; border-bottom:1px solid #ebe6dd; }
+  .tbl-wrap th { background:#FAF8F5; font-size:.72rem; letter-spacing:.08em; text-transform:uppercase; color:#8C6D46; }
+  .tbl-wrap tr:last-child td { border-bottom:0; }
+  /* Article typography */
+  .article { font-size:1.05rem; line-height:1.8; color:#2a302c; }
+  .article p { margin:1.1rem 0; }
+  .article h4 { font-family:'Newsreader',Georgia,serif; font-size:1.7rem; line-height:1.25; margin:3rem 0 .6rem; color:#1F2421; font-weight:500; }
+  .article h5 { font-family:'Newsreader',Georgia,serif; font-size:1.25rem; margin:2rem 0 .4rem; color:#8C6D46; font-weight:600; }
+  .article ul { list-style:disc; padding-left:1.4rem; margin:1rem 0; }
+  .article li { margin:.55rem 0; }
+  .article a { color:#8C6D46; text-decoration:underline; text-underline-offset:3px; word-break:break-word; }
+  .article figure { margin:2rem 0; text-align:center; }
+  .article figure img { max-width:100%; height:auto; margin:0 auto; border-radius:.75rem; border:1px solid #ebe6dd; background:#fff; }
+  .article figcaption { font-size:.88rem; color:#5b625d; margin-top:.8rem; line-height:1.6; }
+  .article .refs p { font-size:.92rem; line-height:1.65; padding-left:1.6rem; text-indent:-1.6rem; margin:.8rem 0; }
+  .article tbl-wrap p { margin:0; }
+  .fade { opacity:0; transform:translateY(14px); transition:opacity .8s ease, transform .8s ease; }
+  .fade.in { opacity:1; transform:none; }
+  @media (prefers-reduced-motion: reduce) { .fade { opacity:1; transform:none; transition:none; } .card:hover { transform:none; } html { scroll-behavior:auto; } }
+</style>
+</head>
+<body class="font-sans antialiased">
+<noscript><p class="p-6 text-center">This portfolio needs JavaScript enabled to display case studies.</p></noscript>
+
+<!-- NAV -->
+<header class="sticky top-0 z-40 bg-ivory/90 backdrop-blur border-b border-stone-200/80">
+  <div class="max-w-7xl mx-auto px-6 lg:px-12 h-16 flex items-center justify-between">
+    <a href="#top" class="font-serif text-xl tracking-tight">Aurelia Virgita Claudia</a>
+    <nav class="hidden md:flex items-center gap-8 text-sm text-stone-600" aria-label="Primary">
+      <a class="hover:text-bronze transition" href="#about">About</a>
+      <a class="hover:text-bronze transition" href="#thought-leadership">Thought Leadership</a>
+      <a class="hover:text-bronze transition" href="#portfolio">Portfolio</a>
+      <a class="hover:text-bronze transition" href="#contact">Contact</a>
+    </nav>
+    <button id="menu-btn" class="md:hidden p-2 -mr-2" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 8h16M4 16h16"/></svg>
+    </button>
+  </div>
+  <nav id="mobile-nav" class="hidden md:hidden border-t border-stone-200/80 px-6 py-4 flex flex-col gap-4 text-sm bg-ivory" aria-label="Mobile">
+    <a href="#about">About</a><a href="#thought-leadership">Thought Leadership</a><a href="#portfolio">Portfolio</a><a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main id="top">
+<!-- HERO -->
+<section id="about" class="max-w-7xl mx-auto px-6 lg:px-12 pt-12 pb-20 lg:pt-16">
+  <div class="grid lg:grid-cols-2 gap-12 lg:gap-16 items-start">
+    <div>
+      <p class="lbl mb-5">Portfolio</p>
+      <h1 class="font-serif text-5xl sm:text-6xl leading-[1.02] tracking-tight font-light">Aurelia Virgita Claudia</h1>
+      <div class="mt-8 space-y-5 text-[1.02rem] leading-8 text-stone-700" id="exec-summary"></div>
+      <div class="mt-8"><p class="lbl mb-3">Core strengths</p><div class="flex flex-wrap gap-2" id="strengths"></div></div>
+    </div>
+    <aside aria-labelledby="spot-h" class="lg:pt-2">
+      <p class="lbl mb-5" id="spot-h">Featured Keynote &amp; Broadcast Spotlight</p>
+      <div id="hero-keynote"></div>
+      <div class="mt-6 grid sm:grid-cols-2 gap-5" id="hero-media"></div>
+    </aside>
+  </div>
+  <div class="mt-16 pt-10 border-t border-stone-200/80 grid lg:grid-cols-12 gap-10 lg:gap-16">
+    <dl class="lg:col-span-5 grid grid-cols-3 gap-6" id="metrics"></dl>
+    <div class="lg:col-span-7">
+      <p class="lbl mb-4">Worked with</p>
+      <ul class="grid sm:grid-cols-2 gap-x-8 text-sm text-stone-700" id="partners"></ul>
+    </div>
+  </div>
+</section>
+
+<!-- THOUGHT LEADERSHIP -->
+<section id="thought-leadership" class="max-w-7xl mx-auto px-6 lg:px-12 pb-24">
+  <p class="lbl mb-3">Featured thought leadership</p>
+  <div id="spotlights" class="space-y-8"></div>
+</section>
+
+<!-- PORTFOLIO -->
+<section id="portfolio" class="border-t border-stone-200/80">
+  <div class="max-w-7xl mx-auto px-6 lg:px-12 py-24">
+    <div class="max-w-2xl">
+      <p class="lbl mb-3">Portfolio</p>
+      <h2 class="font-serif text-4xl sm:text-5xl font-light tracking-tight">Selected Work</h2>
+    </div>
+    <div class="mt-10 flex gap-2 overflow-x-auto pb-2 -mx-6 px-6 lg:mx-0 lg:px-0 lg:flex-wrap" id="filters" role="group" aria-label="Filter portfolio by category"></div>
+    <div class="mt-10 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8" id="grid" aria-live="polite"></div>
+  </div>
+</section>
+
+<!-- FRAMEWORKS -->
+</main>
+
+<!-- CONTACT / FOOTER -->
+<footer id="contact" class="border-t border-stone-200/80">
+  <div class="max-w-7xl mx-auto px-6 lg:px-12 py-24 grid lg:grid-cols-12 gap-10 items-end">
+    <div class="lg:col-span-7">
+      <p class="lbl mb-3">Contact</p>
+      <h2 class="font-serif text-4xl sm:text-5xl font-light tracking-tight leading-tight">Open to global opportunities across program management, strategic partnerships, philanthropy, and policy.</h2>
+      <p class="mt-5 text-stone-600 max-w-xl leading-7">Reach out about philanthropy strategy, partnerships, research or speaking engagements.</p>
+    </div>
+    <div class="lg:col-span-5 flex flex-wrap gap-3 lg:justify-end" id="contact-btns"></div>
+  </div>
+  <div class="border-t border-stone-200/80">
+    <div class="max-w-7xl mx-auto px-6 lg:px-12 py-6 text-xs text-stone-500 flex flex-wrap justify-between gap-2">
+      <span>© <span id="yr"></span> Aurelia Virgita Claudia</span><span>Jakarta, Indonesia</span>
+    </div>
+  </div>
+</footer>
+
+<!-- MODAL -->
+<div id="modal" class="hidden fixed inset-0 z-50" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+  <div id="modal-backdrop" class="absolute inset-0 bg-ink/60 backdrop-blur-sm"></div>
+  <div class="absolute inset-0 overflow-y-auto" id="modal-scroll">
+    <div class="min-h-full flex items-start justify-center p-0 sm:p-6 lg:p-10">
+      <div id="modal-panel" class="relative bg-ivory w-full max-w-4xl sm:rounded-3xl shadow-2xl">
+        <button id="modal-close" class="sticky top-4 float-right mr-4 mt-4 z-10 w-10 h-10 rounded-full bg-white border border-stone-200 flex items-center justify-center hover:bg-ink hover:text-white transition" aria-label="Close">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 5l14 14M19 5L5 19"/></svg>
+        </button>
+        <div id="modal-body" class="px-6 sm:px-12 lg:px-16 py-12 sm:py-16"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+/* ==========================================================================
+   EASY-EDIT AREA — everything you normally need to change lives in this block.
+   - Strings may contain simple HTML (<strong>, <em>, <a>).
+   - Link "url" values starting with http(s):// become live buttons; anything else
+     (e.g. "[INSERT ... LINK HERE]") renders as a muted "pending" button with the
+     placeholder only visible as a hover tooltip. Just paste the real URL to activate.
+   - Image "file" values are looked up in IMAGE_DIR. Missing files show a placeholder.
+   ========================================================================== */
+
+const SITE_CONFIG = {
+  name: 'Aurelia Virgita Claudia',
+  tagline: 'Programme | Strategic Management | Research | Partnership',
+  imageDir: 'images/',
+  linkedin: 'https://www.linkedin.com/in/aurelia-virgita-42457360/',
+  email: 'aureliavirgita@gmail.com',
+  showPendingLinks: false  // false = hide buttons whose URL is still a placeholder (and hide the whole links section if none are left); true = show them as muted buttons
+};
+
+const HERO = {
+  summary: [
+    'With 10+ years of experience bridging private-sector innovation and international development, I specialise in program management, behavioural-led frameworks, partnership development and evidence-based Monitoring, Evaluation &amp; Learning (MEL), and have a proven record of managing global portfolios and delivering data-driven solutions that turn social and commercial challenges into sustainable impact.',
+    'My work spans four connected practice areas: <strong>philanthropy, grants and impact investment</strong> (family philanthropy strategy, youth-climate grant mentorship across Africa and Southeast Asia, cause-led campaigns, and investor-grade financial advisory); <strong>partnerships and resource mobilisation</strong> (securing and managing multi-institution coalitions with UNFPA, AVPN, Georgetown University SFS Asia Pacific, Tanoto Foundation, Djarum Foundation, Ishk Tolaram and The Jakarta Post); <strong>research</strong> (qualitative and mixed-methods studies in health, public-sector behaviour, fintech and education technology); and <strong>speaking, advocacy and communications</strong> (U.S. Embassy Jakarta, Indonesian national broadcast on TVRI World News, and policy-facing media strategy).'
+  ],
+  strengths: ['Grant strategy and due diligence','Impact Investment','Partnership development','Mixed-methods research design','Market Intelligence','MEL / SROI','Behavioural science','Financial valuation and market sizing','Policy and media advocacy','Responsible AI'],
+  metrics: [['10+','Years Experience'],['7+','Countries of Collaboration'],['4','Practice Pillars']],
+  /* Featured videos shown on the first screen. "embed" = YouTube video ID (shows an inline player);
+     leave embed out to show a link card instead. Order = display order. */
+  videos: [
+    { title: 'TVRI World News: Roundtable on Community Vetting', caption: 'Opening remarks &amp; TVRI World interview at a Georgetown SFS &amp; AVPN roundtable uniting funders, NGOs, and grassroots leaders on community intelligence, impact investing, and multi-stakeholders collaboration.', url: 'https://www.youtube.com/watch?v=XnHcCJUWMgc', embed: 'XnHcCJUWMgc' },
+    { title: 'TVRI World News morning show: Fertility policy', caption: 'Live placement on “The Real Fertility Crisis in Indonesia” with UNFPA Indonesia and AVPN.', url: 'https://www.youtube.com/results?search_query=TVRI+private+sector+backing+family+policies' }
+  ],
+  partners: ['U.S. Embassy Jakarta','UNFPA','United Nations Volunteer for UNDP Rome Centre Youth4Climate Program','Georgetown SFS Asia Pacific','AVPN (Asian Venture Philanthropy Network)','The Jakarta Post','TVRI World News']
+};
+
+const CATEGORIES = [
+  { key: 'philanthropy', label: 'Philanthropy, Grants & Impact Investment' },
+  { key: 'partnerships', label: 'Partnerships & Resource Mobilization' },
+  { key: 'research',     label: 'Research & Insights' },
+  { key: 'speaking',     label: 'Speaking, Advocacy & Communications' }
+];
+
+/* ---------- THOUGHT LEADERSHIP ARTICLES (add more objects to this array) ----------
+   Section 2 of the Master Document, reproduced verbatim. */
+const ARTICLES_DATA = [
+  {
+    id: 'wealth-transfer',
+    kicker: 'Featured Thought Leadership',
+    title: 'From Wealth Transfer to Purpose Transfer',
+    subtitle: 'How families and advisors can align philanthropic capital with long-term social and economic priorities.',
+    meta: '7 sections · 3 tables · 1 figure · 12 references',
+    links: [
+      { label: 'Read on LinkedIn', url: '[INSERT LINKEDIN ARTICLE LINK HERE]' },
+      { label: 'Broadcast Feature', url: '[INSERT YOUTUBE / PRESS LINK HERE]' }
+    ],
+    /* ARTICLE BODY — verbatim from the Master Document (injected at build time) */
+    html: `<h4>1. Wealth transfer as an economic transition</h4>
+<p>More than US$74 trillion in private wealth is expected to pass between generations worldwide over the next 20 to 25 years. UBS estimates total global transfers of more than US$83 trillion over that period, including about US$9 trillion between spouses and more than US$74 trillion between generations. This is not philanthropic capital; it is a transfer of ownership and decision-making that may influence business continuity, investment priorities and the deployment of capital (UBS, 2025).</p>
+<p>Family philanthropy sits within this wider transition. In my work with a family foundation in Southeast Asia, trusted relationships and professional networks have been an important source of context when identifying partners and opportunities. Combining that knowledge with structured research, local perspectives and impact assessment can give families a broader basis for considering where their support may be most catalytic.</p>
+<p>The potential contribution extends beyond individual grants. Support for early-childhood development and education can strengthen human capital and future earning potential. Preventive healthcare can reduce avoidable illness and help health systems focus resources more effectively. Philanthropic support for independent AI research, public-interest testing, digital skills and responsible-use frameworks can contribute to the conditions needed for safe and inclusive technology adoption. These are potential pathways, not automatic returns: their wider economic effects depend on programme quality, institutional capacity, implementation and coordination with public policy.</p>
+<div class="tbl-wrap"><table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>Area of support</strong></th>
+<th><strong>Potential longer-term contribution</strong></th>
+<th><strong>Evidence and qualification</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Early-childhood development and education</td>
+<td>Learning, foundational skills and future earning capacity can contribute to a more capable workforce.</td>
+<td>A 2025 Vietnam cost-benefit analysis of the Learning Clubs maternal-child intervention estimated US$5.52 in expected lifetime wage benefits per US$1 invested. This is a modelled estimate based on trial outcomes and wage assumptions, not an observed national return (Baek et al., 2025).</td>
+</tr>
+<tr class="even">
+<td>Preventive healthcare</td>
+<td>Prevention and early intervention can reduce premature deaths, strengthen health systems and help preserve healthy working lives.</td>
+<td>WHO’s 2025 investment case identifies cost-effective noncommunicable-disease interventions as both a health and sustainable-development priority; it does not imply that every programme produces the same economic return (WHO, 2025).</td>
+</tr>
+<tr class="odd">
+<td>Responsible AI and digital capacity</td>
+<td>Independent research, evaluation, local expertise and digital skills can help broaden the safe adoption of technology and support innovation.</td>
+<td>The OECD notes that durable productivity effects depend on effective adoption and complementary investment; macroeconomic evidence remains limited and inconclusive. Philanthropy can support enabling conditions, not claim the productivity gains as its own (OECD, 2026).</td>
+</tr>
+</tbody>
+</table></div>
+<p>A practical example is the Lien Foundation’s 2014 commitment of S$5 million to a S$6 million partnership with NTUC First Campus to strengthen Singapore’s preschool sector, complementing public-sector efforts. It illustrates how philanthropic capital can support sector capability and innovation alongside government, rather than operating only at the level of individual service delivery (NTUC First Campus, 2014).</p>
+<h4>2. What the evidence says about family philanthropy in Asia</h4>
+<p>Recent research suggests that family philanthropy in Asia is closely connected to business ownership, trusted networks and family stewardship. The findings do not describe every family, but they identify patterns that advisors and foundations may wish to consider when reviewing philanthropic strategy.</p>
+<div class="tbl-wrap"><table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>Evidence</strong></th>
+<th><strong>What it suggests for philanthropic strategy</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>UBS estimates more than US$74 trillion will transfer between generations globally over the next 20–25 years (2025).</td>
+<td>A major shift in ownership and decision-making is approaching. Families may need to revisit governance, succession and the role of philanthropy in their long-term plans.</td>
+</tr>
+<tr class="even">
+<td>Bridgespan’s dataset covers 186 wealthy families across 20 economies, including 115 in Asia. About 94% of wealth held by the Asian families in the sample remains under founder or second-generation control (2026).</td>
+<td>Many families are still shaping how wealth, business interests and giving will be governed across generations.</td>
+</tr>
+<tr class="odd">
+<td>Business-linked giving is the dominant model in the Bridgespan study: 95% of families in middle-income Asia and 80% in high-income Asia, compared with 45% and 28% respectively in other middle- and high-income economies.</td>
+<td>Family and corporate giving should be considered together, while preserving clear charitable objectives and governance.</td>
+</tr>
+<tr class="even">
+<td>Bridgespan finds that most families report outputs, such as schools built or people trained, while relatively few report outcomes such as learning gains or graduation rates.</td>
+<td>There is an opportunity to strengthen the connection between programme delivery, evidence of change and longer-term results.</td>
+</tr>
+<tr class="odd">
+<td>The Commission on Asian Philanthropy estimates US$109 billion in domestic monetary giving in 2024 across the jurisdictions covered by its research: US$55bn from mass individuals, US$27bn from corporates, US$23bn from public discretionary sources and US$4bn from UHNWIs.</td>
+<td>Family philanthropy is part of a wider system. Its contribution can be strengthened through collaboration with communities, corporates, public institutions and other funders.</td>
+</tr>
+</tbody>
+</table></div>
+<p>The implications are practical. Where philanthropy is closely connected to operating businesses, priorities may evolve with changes in markets, technology, regulation and the family’s own succession plans. Regular market intelligence can help families understand where funding is concentrated, which social needs are emerging and where their capabilities or networks may add value. It can also help distinguish visible activity from outcomes that matter over time.</p>
+<h4>3. From relationships to an evidence base</h4>
+<p>Trusted relationships are an important feature of family philanthropy. They provide context, continuity and access to organisations with which a family may share values. Structured market research can complement these relationships by mapping the wider landscape: who is already funding an issue, where needs remain under-served, what evidence is available and which organisations are positioned to contribute.</p>
+<p>Market research and impact measurement play complementary roles in family philanthropy. Market research helps a family understand its own motivations, the existing funding landscape and the needs that may be overlooked. SROI offers one framework for identifying and valuing the social outcomes experienced by stakeholders, then considering those outcomes in relation to the resources invested.</p>
+<p>This distinction matters when connecting philanthropic decisions to macroeconomic priorities. SROI is generally applied at programme and stakeholder level; it does not measure GDP or prove economy-wide growth. Economic analysis may examine wider effects such as lifetime earnings, workforce participation, health-system costs or productivity spillovers. Used together and with appropriate caution, these methods can help a family understand both the value experienced by people directly affected and the broader pathways through which social investment may contribute to development.</p>
+<h4>4. A five-step market research framework</h4>
+<p>The following framework translates market research into a sequence of decisions for families and their advisors. It begins with the family’s priorities, maps the funding and needs landscape, and ends with an assessment of the outcomes the family intends to support.</p>
+<div class="tbl-wrap"><table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>Step</strong></th>
+<th><strong>Key question</strong></th>
+<th><strong>Practical application</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1. Clarify the family’s priorities</td>
+<td>What does the family want its giving to achieve?</td>
+<td>Understand values, motivations, decision roles, relationship to the family business, time horizon and appetite for risk.</td>
+</tr>
+<tr class="even">
+<td>2. Map existing funding</td>
+<td>Who is already funding what?</td>
+<td>Map themes, regions, organisations, corporate programmes and collaboratives to identify crowded areas and gaps in funding.</td>
+</tr>
+<tr class="odd">
+<td>3. Assess needs</td>
+<td>Where are needs emerging or under-served?</td>
+<td>Combine credible indicators with community perspectives, interviews, surveys and field visits.</td>
+</tr>
+<tr class="even">
+<td>4. Identify opportunities</td>
+<td>Where could the family make an additional contribution?</td>
+<td>Compare funding with need, assess potential partners and conduct proportionate governance, financial and programme due diligence.</td>
+</tr>
+<tr class="odd">
+<td>5. Assess outcomes</td>
+<td>What is expected to change, and how will it be evaluated?</td>
+<td>Agree a small number of outcome indicators, a realistic time horizon and an appropriate method, such as cost-effectiveness analysis or SROI.</td>
+</tr>
+</tbody>
+</table></div>
+<h5>SROI: valuing outcomes and testing credibility</h5>
+<p>Social Return on Investment (SROI) is a structured approach to identifying, measuring and valuing the social outcomes that matter to people affected by a programme, and comparing the value created with the resources invested. The Social Value UK guide sets out six stages: establish scope and identify stakeholders; map outcomes; evidence outcomes and give them a value; establish impact; calculate SROI; and report, use and embed the findings (Social Value UK, 2012).</p>
+<p>A credible analysis tests what would have happened anyway (deadweight), who else contributed to the change (attribution), whether one outcome displaced another benefit (displacement), and whether effects diminish over time (drop-off). Financial proxies should be used only where defensible. Stakeholder involvement, transparency and a commitment not to overclaim are essential. The SROI ratio is not a universal ranking of organisations; its value is in making assumptions visible and testing whether claimed value is credible.</p>
+<figure><img src="images/sroi-process-figure.png" data-file="sroi-process-figure.png" alt="Figure 1. The SROI process" loading="lazy" onerror="imgFallback(this)"><figcaption><em>Figure 1. The SROI process: outcomes are valued, net impact is assessed and findings are shared only after credibility checks. Where assumptions are not credible, the analysis is refined.</em></figcaption></figure>
+<p>Trend scanning runs across all five steps. Reviewing political, economic, social, technological, legal and environmental developments helps families and advisors anticipate changes in needs, funding priorities and operating conditions. The framework informs decisions; it does not replace family values, relationships or judgement.</p>
+<h4>5. Conditions that shape what families and foundations can achieve</h4>
+<p>Philanthropic outcomes depend not only on a family’s strategy but also on the environment in which organisations operate. Three conditions deserve particular attention.</p>
+<p>First, trust and proportionate accountability matter. A 2019 Lombard Odier Foundation–FSG study in Geneva and Vaud found that 64% of 310 surveyed residents trusted public-utility foundations to “do the right thing”. This is a regional Swiss finding, not an Asian benchmark, but it illustrates the importance of public confidence and institutional credibility.</p>
+<p>Second, organisational capacity requires investment. In Bridgespan’s 2026 study of nonprofits in Indonesia, Malaysia and Singapore, seven in ten respondents cited the lack of multiyear, unrestricted funding as a highly or critically important constraint, while more than 80% identified leadership development and staff recruitment and retention as major obstacles. This points to the value of flexible funding and support for the systems that enable organisations to deliver and learn.</p>
+<p>Third, collaboration and digital readiness are essential. The Commission on Asian Philanthropy describes the complementary roles of community, state, corporate and high-net-worth actors. The Tech for Good Institute’s 2026 exploratory study finds that digital giving in Southeast Asia is constrained not only by infrastructure, but also by trust, regulatory uncertainty, nonprofit capacity and behavioural barriers. Technology works best when the surrounding institutions and organisations are equipped to use it.</p>
+<h4>6. Technology and responsible AI in philanthropy</h4>
+<p>Digital tools can make market intelligence and grant management more timely. Data analytics can help track social and economic trends, map funding flows and identify under-served geographies. Digital workflows can simplify grant administration and monitoring, while AI may help organise documents, summarise research and identify questions for due diligence. These tools can support discovery and analysis; they should not replace relationships with communities or the judgement of grantmakers.</p>
+<p>The distinction is especially important in grant selection. Systems trained on historical funding data may reproduce existing patterns, favouring organisations that are already visible, well-resourced or familiar to funders. Smaller, rural or local-language organisations may be disadvantaged if data availability is treated as a proxy for programme quality. UNESCO’s Recommendation on the Ethics of AI provides relevant principles, including human oversight, accountability, transparency, privacy and non-discrimination.</p>
+<ul>
+<li><p><strong>Keep people accountable.</strong> An identified person or authorised committee remains responsible for funding decisions.</p></li>
+<li><p><strong>Do not automate rejection.</strong> AI may support discovery or flag information for review, but should not independently approve, rank out or reject applicants.</p></li>
+<li><p><strong>Test for bias and explain use.</strong> Review whether processes disadvantage smaller, rural or local-language organisations, and give applicants a way to correct errors.</p></li>
+<li><p><strong>Protect data and validate locally.</strong> Collect only necessary information, manage access and retention, and check AI-generated findings against local expertise and field engagement.</p></li>
+</ul>
+<p>The OECD’s 2026 analysis notes that AI’s durable productivity effects will depend on widespread and effective adoption, organisational change and complementary investment; macroeconomic evidence remains limited and inconclusive. Philanthropy can contribute to enabling conditions through independent research, public-interest evaluation, digital skills and responsible governance. It should not claim productivity gains that have not yet been demonstrated.</p>
+<h4>7. From insight to action</h4>
+<p>For advisors</p>
+<ul>
+<li><p>Include a funding-landscape and needs assessment before recommending a theme, region or partner.</p></li>
+<li><p>Set out the expected outcomes, evidence gaps and assumptions behind each recommendation.</p></li>
+<li><p>Review the portfolio periodically as economic, policy and technological conditions change.</p></li>
+</ul>
+<p>For families and foundations</p>
+<ul>
+<li><p>Clarify the family’s purpose, decision rights and approach to the relationship between business and charitable giving.</p></li>
+<li><p>Consider multiyear and flexible support, including appropriate investment in grantee leadership, data and reporting capacity.</p></li>
+</ul>
+<p>The scale of intergenerational wealth transfer creates an opportunity to consider not only how wealth is preserved, but how it is deployed in support of long-term social and economic priorities. Market research can help families understand the landscape; impact measurement can test what changes; and responsible technology can strengthen the evidence available to decision-makers. The objective is not to turn philanthropy into a mechanical exercise, but to make its choices more informed, its partnerships more effective and its contribution more transparent.</p>
+<h4>Method note</h4>
+<p>This article synthesises published research and anonymised professional observations. The five-step framework is the author’s proposed analytical tool, not an empirically validated model. The Vietnam cost-benefit ratio is a modelled estimate based on a specific intervention and assumptions; it is not a universal return benchmark. The cited studies differ in sample, geography, date and method and should not be generalised beyond their scope. No client or grantee data has been used. AI tools supported research synthesis and drafting; the author is responsible for the final analysis and source selection.</p>
+<h4>References</h4><div class="refs">
+<p>Baek, Y., Fisher, J., Tran, T., Owen, A., Nguyen, T., Luchters, S., Hipgrave, D. B., Hanieh, S., Tran, T., Ha, T.-T.-T., Biggs, B.-A., &amp; Ademi, Z. (2025). Economic returns on investing in early childhood development in Vietnam: A cost-benefit analysis. <em>BMC Health Services Research, 25</em>(1), Article 384. <a target="_blank" rel="noopener noreferrer" href="https://doi.org/10.1186/s12913-025-12516-z">https://doi.org/10.1186/s12913-025-12516-z</a></p>
+<p>Commission on Asian Philanthropy. (2026). <em>Strengthening Asia’s philanthropic ecosystems for inclusive and sustainable growth by 2050: Interim report</em>. <a target="_blank" rel="noopener noreferrer" href="https://report.philanthropycommission.asia/">https://report.philanthropycommission.asia/</a></p>
+<p>Lee, X., Lim, G., Liu, Z., Hui, C., Sharma, T., Chen, T. Z., &amp; Thompson, R. (2026). <em>How the world’s wealthiest families give</em>. The Bridgespan Group. <a target="_blank" rel="noopener noreferrer" href="https://www.bridgespan.org/insights/how-the-worlds-wealthiest-families-give">https://www.bridgespan.org/insights/how-the-worlds-wealthiest-families-give</a></p>
+<p>Martin, M., Pfitzer, M., Jais, N., Rodriques, A., &amp; Meiners, O. (2019). <em>Doing better, more efficiently: Measuring and enhancing philanthropic vitality in the Lemanic region</em>. Fondation Lombard Odier. <a target="_blank" rel="noopener noreferrer" href="https://philanthropic-vitality.ch/">https://philanthropic-vitality.ch/</a></p>
+<p>Nicholls, J., Lawlor, E., Neitzert, E., &amp; Goodspeed, T. (2012). <em>A guide to social return on investment</em>. The SROI Network. <a target="_blank" rel="noopener noreferrer" href="https://socialvalueuk.org/wp-content/uploads/2023/01/The-Guide-to-Social-Return-on-Investment-2015-2.pdf">https://socialvalueuk.org/wp-content/uploads/2023/01/The-Guide-to-Social-Return-on-Investment-2015-2.pdf</a></p>
+<p>NTUC First Campus. (2014, September 10). <em>Lien Foundation and NTUC First Campus partner to drive quality, innovation and professionalism of preschool sector</em>. <a target="_blank" rel="noopener noreferrer" href="https://www.ntucfirstcampus.com/news/lien-foundation-and-ntuc-first-campus-partner-to-drive-quality-innovation-and-professionalism-of-preschool-sector/">https://www.ntucfirstcampus.com/news/lien-foundation-and-ntuc-first-campus-partner-to-drive-quality-innovation-and-professionalism-of-preschool-sector/</a></p>
+<p>OECD. (2026). Adopting artificial intelligence: From technological promise to economic gains. In <em>OECD Economic Outlook, Volume 2026 Issue 2: Growth holds, but with thinner buffers</em>. OECD Publishing. <a target="_blank" rel="noopener noreferrer" href="https://doi.org/10.1787/7d1b78b8-en">https://doi.org/10.1787/7d1b78b8-en</a></p>
+<p>Putra, E., Ahmad, F., &amp; Claudio, B. (2026). <em>From payment for goods to payment for good: Digital giving in Southeast Asia—An exploratory study</em>. Tech for Good Institute. <a target="_blank" rel="noopener noreferrer" href="https://techforgoodinstitute.org/research/tfgi-reports/from-payment-for-goods-to-payment-for-good-digital-giving-in-southeast-asia-an-exploratory-study-2/">https://techforgoodinstitute.org/research/tfgi-reports/from-payment-for-goods-to-payment-for-good-digital-giving-in-southeast-asia-an-exploratory-study-2/</a></p>
+<p>Sivarajah, K., Venkatachalam, P., Yap, Y., Rahim, F., Hui, C., Carandang, J., &amp; Thompson, R. (2026). <em>Strengthening nonprofits across Indonesia, Malaysia, and Singapore</em>. The Bridgespan Group. <a target="_blank" rel="noopener noreferrer" href="https://www.bridgespan.org/insights/strengthening-nonprofits-across-indonesia-malaysia-and-singapore">https://www.bridgespan.org/insights/strengthening-nonprofits-across-indonesia-malaysia-and-singapore</a></p>
+<p>UNESCO. (2021). <em>Recommendation on the ethics of artificial intelligence</em>. <a target="_blank" rel="noopener noreferrer" href="https://www.unesco.org/en/legal-affairs/recommendation-ethics-artificial-intelligence">https://www.unesco.org/en/legal-affairs/recommendation-ethics-artificial-intelligence</a></p>
+<p>UBS. (2025). <em>Global wealth report 2025</em>. <a target="_blank" rel="noopener noreferrer" href="https://www.ubs.com/content/dam/assets/wm/static/noindex/gwr-2025-digital.pdf">https://www.ubs.com/content/dam/assets/wm/static/noindex/gwr-2025-digital.pdf</a></p>
+<p>World Health Organization. (2025). <em>Saving lives, spending less: The global investment case for noncommunicable diseases</em>. <a target="_blank" rel="noopener noreferrer" href="https://www.who.int/publications/i/item/9789240115859">https://www.who.int/publications/i/item/9789240115859</a></p>
+</div>`
+  }
+];
+
+/* ---------- PORTFOLIO (add / remove / reorder objects freely) ----------
+   Fields: id, category, title, role, sponsor, metric, brief, approach[], insights[],
+           table{caption,head[],rows[][]}, note, frameworks[], images[{file,caption}], links[{label,url}] */
+const PORTFOLIO_DATA = [
+
+/* ===================== CATEGORY 1 — PHILANTHROPY ===================== */
+{
+  id: '1-1', category: 'philanthropy',
+  title: 'Family Philanthropy & Strategic Grantmaking',
+  role: 'Programme &amp; Partnership Manager — Yayasan Kasira Setia Abadi (<a href="https://kasira.org/" target="_blank" rel="noopener noreferrer" class="text-bronze underline underline-offset-4">kasira.org</a>)',
+  scale: 'US$100K+ average grant size | Emergency Humanitarian Response, Maternal &amp; Child Health, &amp; Environmental Resilience',
+  sponsor: 'Yayasan Kasira Setia Abadi',
+  metric: 'US$100K+ average grant size',
+  brief: 'Transition a family foundation from relationship-led giving to an evidence-informed, accountable grantmaking portfolio—leading end-to-end proposal evaluation, technical due diligence, budget verification, and impact monitoring across high-priority regions in Indonesia.',
+  portfolio: [
+    '<strong>East Indonesia (NTT) Multi-Programme Disaster Response (~US$100K per grant):</strong> Oversaw three concurrent emergency recovery grants covering mobile primary health clinics, Mental Health and Psychosocial Support (MHPSS / Psychological First Aid), and community-based disaster risk reduction (CBDRR) via local Community Health Worker (CHW / cadre) capacity strengthening. Led proposal vetting, financial-control reviews, and programmatic/budget reporting audits with implementing partners.',
+    '<strong>East Indonesia Maternal Health &amp; Stunting Prevention (~US$100K grant):</strong> Managed a prenatal healthcare and stunting-reduction portfolio through structured bi-weekly partner reviews, embedding Social Return on Investment (SROI) and outcome-level indicators to track long-term human capital impact.',
+    '<strong>Kalimantan (Borneo) Peatland Wildfire Emergency Response:</strong> Conducted technical proposal and budget due diligence for rapid environmental and public-health interventions, overseeing partner procurement of specialized peatland fire-suppression vehicles (TOSCA), WASH (clean water) distribution, and school air-filtration units to protect vulnerable children from toxic haze.'
+  ],
+  frameworks: ['Grant Due Diligence &amp; Financial Audits','SROI &amp; Results-Based MEL','Humanitarian &amp; Health Portfolio Oversight','Partner Compliance &amp; Governance'],
+  images: [],
+  links: []
+},
+{
+  id: '1-2', category: 'philanthropy',
+  title: 'UNDP Rome Centre: Youth4Climate Volunteer as Mentor',
+  role: 'Volunteer as Mentor — UNDP Rome Centre Youth4Climate (Global Youth4Climate Solutions 2026 Mentorship), with United Nations Volunteers',
+  scale: '7+ countries (Rwanda, Tanzania, Kenya, Uganda, Egypt, Congo, Indonesia) | Youth-led climate solutions, 2026 Call for Solutions',
+  sponsor: 'UNDP Rome Centre · Youth4Climate · United Nations Volunteers',
+  metric: '7+ countries mentored',
+  brief: 'Supported youth innovators across 7+ countries in developing fundable climate portfolios for the 2026 Call for Solutions.',
+  portfolio: [
+    '<strong>Program management:</strong> end-to-end management of a cross-continental mentorship cohort (Rwanda, Tanzania, Kenya, Uganda, Egypt, Congo, Indonesia).',
+    '<strong>Proposal development &amp; grant coordination:</strong> led technical review and optimisation of innovation proposals to meet international grant-readiness standards.',
+    '<strong>Budget management:</strong> executed results-based budget planning to align climate solutions with donor financial-compliance requirements.',
+    '<strong>Monitoring &amp; evaluation (M&amp;E):</strong> tracked progress through structured 1-on-1 mentoring frameworks to measure the scalability and feasibility of youth-led solutions.'
+  ],
+  frameworks: ['Program management','Grant coordination','Results-based budgeting','M&amp;E','1-on-1 mentoring'],
+  images: [
+    { file: '1.png', caption: 'Youth4Climate mentorship introduction' },
+    { file: '2.png', caption: 'Mentor profile card' }
+  ],
+  links: [
+    { label: 'View Programme', url: '[INSERT UNDP YOUTH4CLIMATE PROGRAMME LINK HERE]' }
+  ]
+},
+{
+  id: '1-3', category: 'philanthropy',
+  title: 'Inspiring Asia Micro Film Festival 2025',
+  role: 'Partnership Manager — Campaign for Good',
+  scale: '2.3M+ social media impressions · 2,180+ verified supporters · 4,680+ social actions · 58 film submissions | Youth mental well-being, with Inspiring Asia, Tanoto Foundation and Djarum Foundation',
+  sponsor: 'Inspiring Asia · Tanoto Foundation · Djarum Foundation',
+  metric: '2.3M+ social impressions',
+  brief: '#InspiringIndonesia: transform a national filmmaking competition into a youth mental well-being movement, securing institutional partners and driving measurable public engagement.',
+  portfolio: [
+    '<strong>Partner brand alignment:</strong> oversaw brand communication alignment across all partners (Inspiring Asia, Tanoto Foundation, Djarum Foundation).',
+    '<strong>Campaign results:</strong> 2.3M+ social media impressions, 2,180+ verified supporters, 4,680+ social actions and 58 film submissions.',
+    '<strong>Post-campaign survey:</strong> responsible for the survey, which showed a strong awareness shift on youth mental well-being.'
+  ],
+  frameworks: ['Cause-led campaign','Partner brand alignment','Post-campaign survey','Youth mental well-being'],
+  images: [
+    { file: '7.png', caption: 'Festival website, desktop and mobile' },
+    { file: '8.png', caption: 'Best-Project winner feature' }
+  ],
+  links: [
+    { label: 'Broadcast Feature', url: '[INSERT YOUTUBE / PRESS LINK HERE]' }
+  ]
+},
+
+/* ===================== CATEGORY 2 — PARTNERSHIPS ===================== */
+{
+  id: '2-1', category: 'partnerships',
+  title: 'Fertility Crisis Policy',
+  role: 'Partnership Manager at Campaign for Good',
+  sponsor: 'UNFPA Indonesia · Asian Venture Philanthropy Network · TVRI World News',
+  metric: '70+ leaders convened',
+  brief: 'Strategic policy initiative “The Real Fertility Crisis in Indonesia”: elevate UNFPA’s fertility crisis research findings to a national policy and private-sector audience.',
+  approach: [
+    'Coordinated live national broadcast placement.',
+    'Managed cross-institutional communications across three international organisations.'
+  ],
+  insights: [
+    'Maintained live placement on the TVRI World News morning show.',
+    '70+ government, private-sector and philanthropy leaders convened.',
+    'Press release published on UNFPA Indonesia’s official website.',
+    'Evidence-based advocacy reached a national broadcast audience.'
+  ],
+  frameworks: ['Evidence-based advocacy','Broadcast placement','Multi-institution communications','Private-sector engagement'],
+  images: [
+    { file: '5.png', caption: 'UNFPA Indonesia press release' },
+    { file: '6.png', caption: 'Event social post' }
+  ],
+  links: [
+    { label: 'Read Press Release', url: '[INSERT UNFPA INDONESIA PRESS RELEASE LINK HERE]' },
+    { label: 'Broadcast Feature', url: 'https://www.youtube.com/results?search_query=TVRI+private+sector+backing+family+policies' }
+  ]
+},
+{
+  id: '2-2', category: 'partnerships',
+  title: 'Community-Led Social Program Roundtable',
+  role: 'Partnership Manager at Campaign for Good',
+  sponsor: 'Georgetown University SFS Asia Pacific · Asian Venture Philanthropy Network · Tanoto Foundation · The Indonesian Philanthropy Association',
+  metric: '98% back community co-design',
+  brief: 'A community intelligence roundtable on community vetting, co-hosted with Georgetown University SFS Asia Pacific: convene philanthropy networks, foundations, corporates and NGOs to explore how communities can shape social programs, and generate national media visibility for the conversation.',
+  approach: [
+    'Gathered 80 institutional representatives across all SDG fields.',
+    'Managed national broadcast coverage on TVRI World News, with responsibility for press, social media and broadcast media strategy.',
+    'Collected insights after the event through a feedback survey.'
+  ],
+  insights: [
+    '80 institutional representatives across all SDG fields attended.',
+    'National broadcast coverage on TVRI World News.',
+    'Event feedback survey: 98% of participants agreed social initiatives should be built together with local communities, not just for them.'
+  ],
+  frameworks: ['Community vetting','Multi-stakeholder convening','Media strategy','Post-event feedback survey'],
+  images: [
+    { file: '4.png', caption: 'Campaign for Good LinkedIn article on the community intelligence roundtable' }
+  ],
+  links: [
+    { label: 'Broadcast Feature', url: 'https://www.youtube.com/watch?v=XnHcCJUWMgc' },
+    { label: 'Read LinkedIn Article', url: '[INSERT CAMPAIGN FOR GOOD LINKEDIN ARTICLE LINK HERE]' }
+  ]
+},
+{
+  id: '2-3', category: 'partnerships',
+  title: 'Eye Health Awareness Campaign (#MelihatMasaDepan)',
+  role: 'Partnership Manager at Campaign for Good',
+  sponsor: 'The Jakarta Post (anchor media partner) · Ishk Tolaram · multiple eye health institutions across Indonesia',
+  metric: 'Grant secured by competitive pitch',
+  brief: 'A national campaign to improve eye health awareness in Indonesia through a community-driven, research-backed approach.',
+  approach: [
+    'End-to-end proposal development, concept note and budget pitch.',
+    'Landscape study design and research methodology.',
+    'Media partnership negotiation and MoU management.',
+    'Community research coordination (1,700+ respondents across Java).'
+  ],
+  insights: [
+    'Grant secured via a competitive pitch process.',
+    'Reviewed the landscape study on eye health facilities and awareness in Indonesia, with 1,700+ survey respondents across regions.'
+  ],
+  frameworks: ['Proposal development','Landscape study','Research methodology','MoU management'],
+  images: [ { file: '9.png', caption: 'Campaign title graphic' } ],
+  links: [
+    { label: 'Read Jakarta Post Article', url: '[INSERT THE JAKARTA POST ARTICLE LINK HERE]' }
+  ]
+},
+
+/* ===================== CATEGORY 3 — RESEARCH & INSIGHTS ===================== */
+{
+  id: '3-1', category: 'research',
+  title: 'Telemedicine Strategic Research & Policy Analysis',
+  role: 'Researcher',
+  sponsor: 'Digital healthcare platform and mobile app based in Indonesia',
+  metric: 'Six quality domains mapped',
+  brief: 'Map professional barriers, ethics risks and equity potential for private-sector telemedicine adoption, and translate them into a strategic roadmap.',
+  approach: [
+    'Multi-stakeholder qualitative approach: in-depth interviews and focus groups with specialists (Internal Medicine, Dermatology) and allied health professionals.',
+    'Investigated the knowledge-practice gap on medical ethics, user anonymity and digital malpractice risk.',
+    'Evaluated teleconsultation as a Social Determinant of Health (SDOH) intervention.',
+    'Analysed the impact of universal health insurance on disparities.'
+  ],
+  insights: [
+    'Telemedicine acts as a Health Literacy Engine, essential for health equity, rather than just a commercial service.',
+    '“Digital Friction” points (user misconduct, low patient health literacy) compromise the efficacy of online consultations.'
+  ],
+  tables: [{
+    caption: 'Core functions, strategic actions and impact',
+    head: ['Core Function','My Strategic Action','Achievement & M&E Impact'],
+    rows: [
+      ['<strong>Empirical Framework Development</strong><br>Research Design','Deployed a multi-stakeholder qualitative approach using in-depth interviews and focus groups with specialists (Internal Medicine, Dermatology) and allied health professionals.','Analyze qualitative data from IDI and FGD to synthesize key themes across six quality domains, providing a comprehensive map of professional barriers to digital health adoption.'],
+      ['<strong>Perceptions & Ethics Mapping</strong><br>Behavioral Framework','Investigated the Knowledge-Practice gap regarding medical ethics, user anonymity, and the risk of digital malpractice within private-sector health tech.','Identified critical “Digital Friction” points, including user misconduct and low patient health literacy, which compromise the efficacy of online consultations.'],
+      ['<strong>Health Equity Strategy</strong><br>Policy Advocacy','Evaluated the role of teleconsultation as a Social Determinant of Health (SDOH) intervention for vulnerable and socially-stigmatized populations.','Formulated a strategic roadmap for integrating private-sector innovation into the national health system through comprehensive regulatory protection.'],
+      ['<strong>M&E for Health and Access</strong><br>Strategic Impact','Analyzed the impact of universal health insurance on disparities and determined how telemedicine can resolve centralized facility limitations.','Established that telemedicine acts as a Health Literacy Engine, essential for health equity, rather than just a commercial service.']
+    ]
+  }],
+  frameworks: ['Research design','Behavioral framework','Policy advocacy','Strategic impact'],
+  images: [],
+  links: []
+},
+{
+  id: '3-2', category: 'research',
+  title: 'Waste Management Research Program',
+  role: 'Researcher',
+  sponsor: 'Public hospital in Indonesia',
+  metric: '90%+ staff compliance',
+  brief: 'Audit waste-management behaviour at a public hospital in Indonesia and design a sustainable improvement strategy.',
+  approach: [
+    'Multi-method empirical study: overt observation plus in-depth interviews.',
+    'Knowledge-Attitude-Practice (KAP) framework to separate staff training from actual visitor disposal habits.',
+    'Seven months of disposal reports analysed by clinical vs public department.',
+    '“Waste Bank” incentive system evaluated, translating WHO plastic management protocols into a circular economy model.'
+  ],
+  insights: [
+    '90%+ staff compliance was offset by visitor knowledge gaps, so the strategy moved from “staff training” to “public nudge infrastructure”.',
+    'High-risk “Mixed Waste” zones identified for targeted interventions.',
+    'Non-medical waste reframed from a cost centre into a revenue-generating asset for clinical departments.'
+  ],
+  tables: [{
+    caption: 'Core functions, strategic actions and impact',
+    head: ['Core Function','My Strategic Action','Achievement & M&E Impact'],
+    rows: [
+      ['<strong>Empirical Framework Development</strong><br>Research Design','Designed and executed a multi-method empirical study (Overt Observation + In-depth Interviews) to audit waste management behavior at Public Hospital in Indonesia.','Established a baseline behavioral map for Indonesia’s largest public hospitals, identifying critical infrastructure gaps in waste segregation.'],
+      ['<strong>KAP Analysis</strong><br>Behavioral Framework','Applied the Knowledge-Attitude-Practice (KAP) framework to isolate discrepancies between staff training and actual visitor disposal habits.','Discovered that 90%+ staff compliance was being offset by visitor knowledge gaps, pivoting the strategy from “staff training” to “public nudge infrastructure.”'],
+      ['<strong>Data-Driven Monitoring</strong><br>M&E Operations','Analyzed 7 months of disposal reports to quantify waste volume trends and segregation accuracy rates across clinical vs. public departments.','Identified high-risk “Mixed Waste” zones, enabling targeted interventions that optimized waste collection efficiency and reduced environmental hazards.'],
+      ['<strong>Sustainability Modeling</strong><br>Program Scaling','Evaluated the “Waste Bank” incentive system, translating WHO plastic management protocols into a circular economy model for public health settings.','Transformed non-medical waste from a cost-center into a revenue-generating asset for clinical departments, ensuring long-term program sustainability.']
+    ]
+  }],
+  frameworks: ['Research design','Behavioral framework','M&E operations','Program scaling'],
+  images: [],
+  links: []
+},
+{
+  id: '3-3', category: 'research',
+  title: 'Applied Behavioral Research: AI Product Strategy',
+  role: 'Associate Partner, SandyaKala &amp; Company',
+  sponsor: 'One of Indonesia’s trusted tax consulting firms (confidential), AI-powered tax consultation platform',
+  metric: '11 business owners interviewed',
+  brief: 'Before scaling an AI tax consultation platform, the team needed to know whether the market wants an AI tax assistant, who the right users are, and whether the product experience builds enough trust to drive adoption.',
+  approach: [
+    'Led end-to-end mixed-method research: market sizing, in-depth interviews with business owners, product concept testing, and UI/UX evaluation using a usability framework.',
+    '<strong>Sample:</strong> 11 business owners across Tech Startups, HR Consultancy, Energy, Creative Agency, Retail and F&amp;B, representing diverse tax complexity levels and the product’s user personas.',
+    '<strong>Methods:</strong> in-depth interviews (IDI), SWOT analysis, concept testing (A/B testing), think-aloud usability sessions, and competitive benchmarking (client’s product vs other generative AI products such as ChatGPT and Gemini).'
+  ],
+  insights: [
+    'In-depth interviews with 11 business owners across 5 sectors.',
+    '<strong>The real opportunity:</strong> users who currently rely on Google, WhatsApp groups and friends for tax questions, and would pay for something more accurate.',
+    'This project applies cognitive psychology frameworks to evaluate technology products, the same methodology used in programme design and campaign strategy.'
+  ],
+  tables: [{
+    caption: 'UI/UX evaluation: Nielsen Norman Group’s 10 Usability Heuristics and benchmarking against other generative AI products',
+    head: ['Heuristic','Issue Found','Recommendation'],
+    rows: [
+      ['Visibility of System Status','No meaningful loading feedback; users felt uncertain while waiting','Add a progress message: “Preparing a verified, regulation-based answer...”'],
+      ['Match System to Real World','Legal language dominated responses; users found it hard to act on','Lead with plain-language summary, follow with legal citation'],
+      ['User Control','No option to choose response depth','Add a toggle: “Quick Overview” vs “Detailed with Legal Basis”'],
+      ['Error Prevention','Users couldn’t flag potentially inaccurate answers','Add per-response feedback: “Was this helpful? Flag an issue”'],
+      ['Recognition Over Recall','First-time users unsure how to start or what to ask','Add visible onboarding prompts explaining the two core use cases'],
+      ['Aesthetic & Minimalist Design','UI felt functional but visually plain, reducing perceived credibility','Refresh visual hierarchy and colour palette to signal legal authority']
+    ]
+  }],
+  frameworks: ['Mixed-method research','In-depth interviews','Concept testing (A/B)','SWOT','Usability heuristics'],
+  images: [ { file: '12.png', caption: 'What the market actually needs: research findings and product implications' } ],
+  links: []
+},
+{
+  id: '3-4', category: 'research',
+  title: 'EdTech & Career Mentoring Platform — Market Research & Go-to-Market Strategy',
+  role: 'Consultant, Market Intelligence (SandyaKala &amp; Company)',
+  sponsor: 'Early-stage Ed-Tech StartUp (confidential)',
+  metric: 'Top-down TAM / SAM / SOM',
+  brief: 'Test demand for a premium mentoring service bundled with e-books and audiobooks, size the market and recommend positioning, pricing logic and go-to-market.',
+  approach: [
+    '<strong>Desk research:</strong> competitive analysis and SWOT, demographic / psychographic / socioeconomic segmentation, 2×2 positioning matrix (personalisation vs service diversity), and top-down TAM / SAM / SOM.',
+    '<strong>Why top-down:</strong> the company had no revenue data yet, so size was benchmarked from competitors and comparable services, with median pricing to avoid outlier distortion.',
+    '<strong>Primary research:</strong> in-depth interviews with a diverse sample, then a survey whose multiple-answer options were coded from the interview themes.'
+  ],
+  insights: [
+    'Mentoring is seen as a long-term investment in oneself; practical skills and direct mentor interaction matter most.',
+    'Barriers: procrastination, time, not knowing where to look, and free alternatives that reduce urgency.',
+    'Drivers: affordability, flexible scheduling and measurable outcomes (pre/post tests).',
+    'Audiobooks win on convenience, but curation quality decides value; role-model analysis guides KOL selection.',
+    '<strong>Strategic conclusion:</strong> position the EdTech Startup online mentoring and audiobook products as an investment in future resilience; differentiate through personalisation, measurable outcomes and curated audio / e-book content rather than price.'
+  ],
+  frameworks: ['Top-down TAM / SAM / SOM','SWOT','2×2 positioning matrix','Segmentation','Interviews → survey'],
+  images: [ { file: 'edtech-tam-sam-som.png', caption: 'TAM / SAM / SOM sizing logic' } ],
+  links: []
+},
+{
+  id: '3-5', category: 'research',
+  title: 'Market Research & Investment Strategy: Film Production House Slate',
+  role: 'Associate Partner, SandyaKala &amp; Company',
+  sponsor: 'Production house (client name confidential)',
+  metric: '4-project optimised slate',
+  brief: 'A production house with three original films across different genres needed evidence-backed research to attract the right investors and build a credible go-to-market plan for each title.',
+  approach: [
+    '<strong>What I delivered:</strong> market research → audience behaviour analysis → financial viability modelling → investor-matched strategy per film genre.',
+    '<strong>Behavioral science:</strong> applied psychological frameworks to understand audience demand before a single ticket is sold.',
+    '<strong>Market analysis:</strong> deep-dive into theatrical film markets and genre performance benchmarks to identify commercial upside.',
+    '<strong>Financial modelling:</strong> calculated hurdle rates and break-even points to give investors a transparent risk/return profile.',
+    '<strong>Go-to-market strategy:</strong> matched each film’s audience, distribution strategy and investor profile, turning research into a market-ready pitch.'
+  ],
+  insights: [
+    '<strong>Why it mattered:</strong> starting from evidence, not assumption, and building differentiated strategies for different audiences, investors and commercial outcomes from the same brief.',
+    '<strong>Proof of concept, global IP performance:</strong> Barbie (2023), the highest-grossing film worldwide of 2023 at $1.45 billion, set a new standard for behavioural-led marketing.',
+    '<strong>Outcome, 4-project optimised slate:</strong> synthesised behavioural triggers with recoupment logic to move capital from “interest” to “investment” through data-backed go-to-market precision.'
+  ],
+  tables: [
+    {
+      caption: 'Behavioral case study: Barbie (2023)',
+      head: ['Driver Type','What It Means','How Barbie Activated It','Insights'],
+      rows: [
+        ['Visual Saliency','Distinctive visuals that stop scrolling.','High-contrast pink and iconic imagery, instantly recognisable globally.','IP films must own a visual identity before the trailer drops.'],
+        ['Emotional Arousal','Emotions drive memory and word-of-mouth.','Humor, nostalgia, and feminist tension; audiences felt a deep connection.','Comedy/Fantasy must make people feel, not just laugh.'],
+        ['Narrative Transp.','Lost in a story leads to advocacy.','Reframed a childhood toy as an adult cultural conversation.','Even familiar IP needs a fresh angle to earn attention.'],
+        ['Memory Resonance','Familiar symbols lower barriers.','Global childhood nostalgia for Barbie; zero explanation needed.','Existing IP inherits recognition; original IP must build it.'],
+        ['Social Proof','Prestige reduces audience uncertainty.','A-list cast and director Greta Gerwig created multi-layered validation.','Prestige creative talent changes the investor conversation.'],
+        ['Virality & Identity','Identity-driven films spread faster.','“Wearing pink” became a social participation ritual globally.','Cultural identity hooks spread content organically.'],
+        ['FOMO','Collective attention creates urgency.','“Barbenheimer” became a cultural moment you couldn’t opt out of.','Event framing can be engineered, not just hoped for.']
+      ]
+    },
+    {
+      caption: 'Investment strategy',
+      head: ['Core Function','My Strategic Actions','Investment Outcome & Risk Assessment'],
+      rows: [
+        ['Portfolio Valuation (Slate Strategy)','Developed a multi-title comparative valuation framework to distinguish between commercial theatrical capital and prestige/impact capital needs.','Optimized investor-project alignment by ranking diverse assets based on IP scalability and return profiles, ensuring targeted outreach to high-fit capital partners.'],
+        ['Financial Modeling (Capital Structuring)','Designed standardized recoupment logic including 115% hurdle rates, 15% sweat equity waivers, and mandatory third-party collection management.','Institutionalized a transparent “Investor-First” framework, securing clear paths for 100% net revenue flow prior to investor recoupment before profit splits.'],
+        ['Investment Analysis (Return Modeling)','Modeled genre-specific performance benchmarks using MOIC (Multiple on Invested Capital) and admission-based break-even thresholds.','Established data-backed fundraising benchmarks, allowing for honest investor communication regarding risk profiles and theatrical dependence.'],
+        ['Strategic Advisory (Exit Planning)','Mapped cross-platform monetization pathways across Global SVOD, theatrical release, regional licensing, and soft-IP/merchandise optionality.','Maximised long-tail project value by identifying high-potential ancillary revenue streams and regional licensing markets for diversified portfolio returns.']
+      ]
+    }
+  ],
+  note: 'Client name confidential. Financial figures illustrate methodology only.',
+  refs: [
+    'Berger, J. (2013). <em>Contagious: Why Things Catch On.</em>',
+    'Cialdini, R. B. (2001). <em>Influence: Science and Practice.</em>',
+    'Green, M. C., &amp; Brock, T. C. (2000). The role of transportation in narrative persuasion.',
+    'Kensinger, E. A. (2009). Emotion and memory. <em>Current Directions in Psychological Science.</em>',
+    'Phelps, E. A. (2004). Human emotion and memory. <em>Annual Review of Psychology.</em>'
+  ],
+  frameworks: ['Behavioral science','Market analysis','Financial modelling','Go-to-market strategy','Investor matching'],
+  images: [
+    { file: '10.png', caption: 'Market sizing → audience behaviour analysis → financial viability modelling → go-to-market' },
+    { file: '11.png', caption: 'Audience behaviour analysis: internal and external drivers' }
+  ],
+  links: []
+},
+{
+  id: '3-6', category: 'research',
+  title: 'Academic Publication: Science Majoring Background Modulates the Psychological Responses to Stress on Numerical Task',
+  role: 'Co-author',
+  sponsor: 'Indrayanti, Aurelia Virgita Claudia, Satrio Priyo Adi, and Galang Lufityanto · <em>Gadjah Mada Journal of Psychology (GamaJoP)</em>, Vol. 8, No. 2 (2022)',
+  metric: 'Peer-reviewed · GamaJoP 2022',
+  brief: 'Peer-reviewed study on how a science-majoring background modulates psychological responses to stress during a numerical task.',
+  approach: [ 'Full methodology is set out in the published paper; see the links below.' ], // TODO: add 2–3 bullets on design and sample if desired
+  insights: [ 'Published in the <em>Gadjah Mada Journal of Psychology</em>, Vol. 8, No. 2 (2022); also indexed on Semantic Scholar.' ],
+  frameworks: ['Peer-reviewed research','Psychology of stress','Numerical task performance','Academic background'],
+  images: [],
+  links: [
+    { label: 'Read Paper', url: 'https://journal.ugm.ac.id/gamajop/article/view/72911' },
+    { label: 'Semantic Scholar', url: 'https://www.semanticscholar.org/paper/Science-Majoring-Background-Modulates-the-Responses-Indrayanti-Claudia/bf647659c9e7f759a41149a4b8ebc5e90dddfa58' },
+    { label: 'Download PDF', url: 'https://pdfs.semanticscholar.org/ac82/db26220238bcc880d95e6d1f5d4e02cd941d.pdf' },
+    { label: 'Garuda Index', url: 'https://garuda.kemdiktisaintek.go.id/author/view/5380953' }
+  ]
+},
+
+/* ===================== CATEGORY 4 — SPEAKING, ADVOCACY & COMMUNICATIONS ===================== */
+{
+  id: '4-1', category: 'speaking',
+  title: 'U.S. Embassy Jakarta (MyAmerica) — Invited Speaker, AI-Volution 2.0: Generative AI for Creative Problem-Solving',
+  cardTitle: 'U.S. Embassy Jakarta (MyAmerica) — Invited Speaker, AI-Volution 2.0', // shorter title used on the portfolio grid card only
+  role: 'Invited Speaker &amp; Workshop Facilitator',
+  sponsor: 'U.S. Embassy Jakarta (MyAmerica) · Biji-biji Initiative · Mereka.idn',
+  metric: 'Human + AI R&amp;D Matrix',
+  brief: 'Delivered an applied R&amp;D session on deploying generative AI as a strategic thinking partner—rather than a passive search shortcut—to accelerate problem-solving across social development, public policy, and education.',
+  approach: [
+    'Translated cognitive neuroscience and Graham Wallas’s four creative stages into a practical Human + AI R&amp;D Matrix (Preparation, Incubation, Illumination, Verification).',
+    'Demonstrated how to use AI as a strategic thinking partner across real-world case studies for intergovernmental institutions, policy analysis, and social-impact program design.',
+    'Led “Red Team” prompt labs using real-world development challenges (such as hybrid rural-urban training design) to stress-test assumptions and mitigate implementation risks.'
+  ],
+  insights: [
+    'Addressed cognitive offloading by training practitioners to audit AI outputs, detect bias, and protect human judgment.',
+    'Demonstrated a replicable framework for multilateral agencies and social-impact teams to streamline research synthesis while maintaining strict human accountability.'
+  ],
+  frameworks: ['Responsible AI Governance','Human-in-the-Loop R&amp;D','Red-Team Prompting','Social Impact &amp; Policy Design'],
+  images: [ { file: '3.png', caption: 'U.S. Embassy Jakarta (MyAmerica) — AI-Volution 2.0 keynote' } ],
+  links: [
+    { label: 'View Event Page', url: '[INSERT MYAMERICA JAKARTA EVENT LINK HERE]' }
+  ]
+},
+{
+  id: '4-2', category: 'speaking',
+  title: 'TVRI World News Live Broadcasts',
+  role: 'Partnership Manager, Campaign for Good (broadcast strategy and coordination)',
+  sponsor: 'TVRI World News · Georgetown University SFS Asia Pacific · UNFPA Indonesia · AVPN',
+  metric: '2 national broadcasts',
+  brief: 'Convert convenings and multilateral research into national broadcast moments, preparing spokespeople and aligning messages across partners.',
+  approach: [
+    'Broadcast press strategy and on-camera interview at Georgetown University.',
+    'Coordinated the live national broadcast placement on the TVRI World News morning show.',
+    'Prepared spokespeople and aligned messages across partners.'
+  ],
+  insights: [ '<strong>Capability demonstrated:</strong> converting convenings and multilateral research into national broadcast moments; preparing spokespeople; aligning messages across partners.' ],
+  table: {
+    caption: 'Broadcasts',
+    head: ['Broadcast','Context','Role and outcome'],
+    rows: [
+      ['<strong>TVRI World News: Roundtable on Community Vetting</strong>','National coverage of Indonesia roundtable on community intelligence on social development, co-hosted with Georgetown University SFS Asia Pacific','On-camera interview at Georgetown University; broadcast press strategy; national broadcast coverage secured'],
+      ['<strong>TVRI World News morning show: Fertility policy</strong>','Live placement on “The Real Fertility Crisis in Indonesia” with UNFPA Indonesia and AVPN','Coordinated the live national broadcast placement; segment framed private-sector backing of family policies']
+    ]
+  },
+  frameworks: ['Broadcast strategy','Spokesperson preparation','Message alignment','Evidence-to-narrative translation'],
+  images: [
+    { file: 'tvri-interview.jpg', caption: 'TVRI World interview at Georgetown' },
+    { file: 'tvri-fertility-live-broadcast.jpg', caption: 'Live broadcast still, “Private sector backing family policies” chyron' }
+  ],
+  links: [
+    { label: 'Broadcast Feature: Roundtable', url: 'https://www.youtube.com/watch?v=XnHcCJUWMgc' },
+    { label: 'Broadcast Feature: Fertility Policy', url: 'https://www.youtube.com/results?search_query=TVRI+private+sector+backing+family+policies' },
+    { label: 'Broadcast Feature', url: '[INSERT YOUTUBE / PRESS LINK HERE]' }
+  ]
+},
+{
+  id: '4-3', category: 'speaking',
+  title: 'UNFPA Indonesia & The Jakarta Post National Media Strategy',
+  role: 'Partnership Manager, Campaign for Good',
+  sponsor: 'UNFPA Indonesia · AVPN · TVRI World News · The Jakarta Post (anchor media partner, eye-health campaign)',
+  metric: '2 national media partnerships',
+  brief: 'Build multi-channel media strategies that carry evidence-based advocacy to national audiences: a policy-facing campaign with a multilateral agency, and a research-backed public-health awareness campaign with a national English-language newspaper as anchor partner.',
+  approach: [
+    'Secured the UNFPA and AVPN partnerships and published a press release on UNFPA Indonesia\'s official website.',
+    'Coordinated live national broadcast placement and managed cross-institutional communications across three international organisations.',
+    'Negotiated and managed the anchor-media MoU with The Jakarta Post for #MelihatMasaDepan.',
+    'Shaped press, LinkedIn and broadcast strategy for the community-vetting roundtable.'
+  ],
+  insights: [
+    'Strategic national media partnership established with The Jakarta Post.',
+    '<strong>Capability demonstrated:</strong> media-partnership negotiation · MoU management · multi-organisation message alignment · evidence-to-narrative translation for policy audiences.'
+  ],
+  frameworks: ['Media-partnership negotiation','MoU management','Message alignment','Evidence-to-narrative'],
+  images: [
+    { file: 'unfpa-press-release-screenshot.png', caption: 'UNFPA Indonesia press release' },
+    { file: 'unfpa-instagram-carousel.png', caption: 'Social card' },
+    { file: 'jakarta-post-partnership-graphic.png', caption: 'Partner card from the eye-health campaign' }
+  ],
+  links: [
+    { label: 'Read Press Release', url: '[INSERT UNFPA INDONESIA PRESS RELEASE LINK HERE]' },
+    { label: 'Read Jakarta Post Article', url: '[INSERT THE JAKARTA POST ARTICLE / PARTNERSHIP LINK HERE]' },
+    { label: 'Broadcast Feature', url: '[INSERT YOUTUBE / PRESS LINK HERE]' }
+  ]
+}
+];
+
+/* ==========================================================================
+   RENDERING LOGIC (no need to edit below this line)
+   ========================================================================== */
+const $ = (s, r = document) => r.querySelector(s);
+const isLive = u => /^https?:\/\//i.test(u || '');
+const catLabel = k => CATEGORIES.find(c => c.key === k).label;
+const IMG = f => SITE_CONFIG.imageDir + f;
+
+window.imgFallback = el => {
+  const file = el.getAttribute('data-file') || el.getAttribute('src');
+  const d = document.createElement('div');
+  d.className = 'img-ph';
+  d.innerHTML = '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="1.5"/><path d="M21 16l-5-5-8 8"/></svg><span>Image pending upload</span><b>' + file + '</b>';
+  el.replaceWith(d);
+};
+
+function linkBtn(l) {
+  if (l.url.indexOf('article:') === 0) return `<button type="button" class="btn-link" data-article="${l.url.slice(8)}">${l.label} →</button>`;
+  if (isLive(l.url)) return `<a class="btn-link" href="${l.url}" ${l.tip ? `aria-label="${l.tip}" title="${l.tip}"` : ''} target="_blank" rel="noopener noreferrer">${l.label} ↗</a>`;
+  return `<span class="btn-link pending" title="Link pending: ${l.url.replace(/"/g, '&quot;')}" aria-disabled="true">${l.label} ↗</span>`;
+}
+const visibleLinks = ls => ls.filter(l => l.url.indexOf('article:') === 0 || isLive(l.url) || SITE_CONFIG.showPendingLinks);
+function tableHtml(t) {
+  return `<div class="tbl-wrap"><table><caption class="sr-only">${t.caption || ''}</caption><thead><tr>${t.head.map(h => `<th scope="col">${h}</th>`).join('')}</tr></thead><tbody>${t.rows.map(r => `<tr>${r.map(c => `<td>${c}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
+}
+
+/* Hero spotlight: U.S. Embassy keynote (from PORTFOLIO_DATA id 4-1) + TVRI videos (HERO.videos) */
+function renderSpotlightHero() {
+  const k = PORTFOLIO_DATA.find(p => p.id === '4-1');
+  const img = k.images && k.images[0];
+  $('#hero-keynote').innerHTML = `
+    <article class="card bg-white rounded-2xl border border-stone-200/80 overflow-hidden">
+      <div class="aspect-[16/8] bg-stone-100 [&>.img-ph]:h-full [&>.img-ph]:rounded-none">${img ? `<img src="${IMG(img.file)}" data-file="${img.file}" alt="${img.caption}" class="w-full h-full object-cover" onerror="imgFallback(this)">` : ''}</div>
+      <div class="p-6">
+        <p class="lbl">Keynote · ${k.role}</p>
+        <h2 class="mt-3 font-serif text-xl sm:text-2xl leading-snug">${k.title}</h2>
+        <p class="mt-3 text-sm text-stone-600 leading-6 line-clamp-3">${k.brief}</p>
+        <button type="button" data-open="4-1" class="btn-link mt-5">View keynote details →</button>
+      </div>
+    </article>`;
+  const play = '<span class="absolute inset-0 flex items-center justify-center"><span class="w-12 h-12 rounded-full bg-white/90 flex items-center justify-center shadow-lg group-hover:scale-105 transition"><svg width="18" height="18" viewBox="0 0 24 24" fill="#1F2421"><path d="M8 5v14l11-7z"/></svg></span></span>';
+  $('#hero-media').innerHTML = HERO.videos.map(v => `
+    <div>
+      ${v.embed
+        ? `<button type="button" data-play="${v.embed}" class="group block relative w-full aspect-video rounded-xl overflow-hidden bg-ink" aria-label="Play video: ${v.title}"><img src="https://img.youtube.com/vi/${v.embed}/hqdefault.jpg" alt="" class="absolute inset-0 w-full h-full object-cover opacity-85 group-hover:opacity-100 transition" onerror="this.remove()">${play}</button>`
+        : `<a href="${v.url}" target="_blank" rel="noopener noreferrer" class="group block relative w-full aspect-video rounded-xl overflow-hidden bg-ink" aria-label="Open: ${v.title}"><span class="absolute inset-0 flex items-end p-3 text-[.7rem] tracking-[.14em] uppercase text-stone-300">TVRI World News</span>${play}</a>`}
+      <p class="mt-3 font-serif text-base leading-snug">${v.title}</p>
+      <p class="mt-1 text-xs text-stone-600 leading-5 line-clamp-4">${v.caption}</p>
+      <a class="mt-2 inline-flex items-center gap-1.5 text-sm font-semibold text-bronze hover:text-ink transition" href="${v.url}" target="_blank" rel="noopener noreferrer">Broadcast Feature ↗</a>
+    </div>`).join('');
+}
+/* Hero */
+function renderHero() {
+  $('#exec-summary').innerHTML = HERO.summary.map(p => `<p>${p}</p>`).join('');
+  $('#strengths').innerHTML = HERO.strengths.map(s => `<span class="pill">${s}</span>`).join('');
+  $('#metrics').innerHTML = HERO.metrics.map(m => `<div class="border-t border-stone-200/80 pt-5"><dd class="font-serif text-4xl lg:text-5xl font-light text-ink leading-none">${m[0]}</dd><dt class="mt-3 text-xs tracking-[.14em] uppercase text-stone-500">${m[1]}</dt></div>`).join('');
+  renderSpotlightHero();
+  $('#partners').innerHTML = HERO.partners.map(p => `<li class="py-2.5 border-b border-stone-200/80">${p}</li>`).join('');
+}
+
+/* Spotlight */
+function renderSpotlights() {
+  $('#spotlights').innerHTML = ARTICLES_DATA.map(a => `
+    <article class="rounded-3xl bg-ink text-ivory overflow-hidden">
+      <div class="max-w-3xl p-8 sm:p-12 lg:p-16">
+        <p class="text-xs tracking-[.16em] uppercase text-gold font-semibold">${a.kicker}</p>
+        <h2 class="mt-5 font-serif text-4xl sm:text-5xl font-light leading-[1.08] tracking-tight">${a.title}</h2>
+        <p class="mt-5 font-serif italic text-xl text-stone-300 leading-snug max-w-xl">${a.subtitle}</p>
+        <p class="mt-8 text-xs text-stone-400 tracking-wide">${a.meta}</p>
+        <button type="button" data-article="${a.id}" class="mt-8 inline-flex items-center gap-2 rounded-full bg-gold text-ink font-semibold text-sm px-6 py-3 hover:bg-white transition">Read Full Article →</button>
+      </div>
+    </article>`).join('');
+}
+
+/* Portfolio grid + filters */
+let activeCat = 'all';
+function renderFilters() {
+  const all = [{ key: 'all', label: 'All' }, ...CATEGORIES];
+  $('#filters').innerHTML = all.map(c => {
+    const n = c.key === 'all' ? PORTFOLIO_DATA.length : PORTFOLIO_DATA.filter(p => p.category === c.key).length;
+    return `<button type="button" class="filter-btn pill shrink-0 whitespace-nowrap text-sm px-4 py-2 hover:border-bronze transition" data-cat="${c.key}" aria-pressed="${c.key === activeCat}">${c.label} <span class="ml-2 opacity-60">${n}</span></button>`;
+  }).join('');
+}
+function renderGrid() {
+  const items = PORTFOLIO_DATA.filter(p => activeCat === 'all' || p.category === activeCat);
+  $('#grid').innerHTML = items.map(p => `
+    <article class="card bg-white rounded-2xl border border-stone-200/80 flex flex-col">
+      <button type="button" data-open="${p.id}" class="text-left w-full h-full flex flex-col p-7 rounded-2xl">
+        <span class="block lbl">${catLabel(p.category)}</span>
+        <span class="block mt-4 font-serif text-2xl leading-snug font-medium">${p.cardTitle || p.title}</span>
+        <span class="block mt-3 text-xs text-stone-500 leading-5">${p.sponsor}</span>
+        <span class="block mt-4 text-sm text-stone-600 leading-6 line-clamp-2">${p.brief}</span>
+        <span class="mt-6 pt-5 border-t border-stone-200/80 flex items-center justify-between gap-3 mt-auto">
+          <span class="text-xs font-semibold text-bronze bg-bronze/10 rounded-full px-3 py-1.5">${p.metric}</span>
+          <span class="text-sm font-semibold whitespace-nowrap">View more →</span>
+        </span>
+      </button>
+    </article>`).join('');
+}
+
+/* Frameworks + contact */
+function renderContact() {
+  const li = SITE_CONFIG.linkedin, em = SITE_CONFIG.email;
+  const btn = (label, href, ok, dark) => ok
+    ? `<a class="btn-link ${dark ? '' : '!bg-white !text-ink border border-stone-300 hover:!bg-ink hover:!text-white'}" href="${href}" ${href.startsWith('http') ? 'target="_blank" rel="noopener noreferrer"' : ''}>${label} ↗</a>`
+    : `<span class="btn-link pending" title="Add this link in SITE_CONFIG">${label} ↗</span>`;
+  $('#contact-btns').innerHTML = btn('LinkedIn', li, isLive(li), true) + btn('Email', 'mailto:' + em, /@/.test(em), false);
+}
+
+/* Modal */
+let lastFocus = null;
+function openModal(html, id) {
+  lastFocus = document.activeElement;
+  $('#modal-body').innerHTML = html;
+  $('#modal').classList.remove('hidden');
+  document.body.style.overflow = 'hidden';
+  $('#modal-scroll').scrollTop = 0;
+  $('#modal-close').focus();
+  if (id) history.replaceState(null, '', '#' + id);
+}
+function closeModal() {
+  $('#modal').classList.add('hidden');
+  document.body.style.overflow = '';
+  history.replaceState(null, '', location.pathname + location.search);
+  if (lastFocus) lastFocus.focus();
+}
+function caseHtml(p) {
+  const phil = p.category === 'philanthropy'; // Philanthropy uses Role / Scale & Focus / Overview / Key Portfolio & Grant Oversight / Frameworks & Capabilities
+  const sec = (label, inner) => `<section class="mt-10"><h3 class="lbl mb-4">${label}</h3>${inner}</section>`;
+  const ul = a => `<ul class="space-y-3 text-[.98rem] leading-7 text-stone-700">${a.map(x => `<li class="pl-5 relative before:content-[''] before:absolute before:left-0 before:top-[.85rem] before:w-2 before:h-px before:bg-bronze">${x}</li>`).join('')}</ul>`;
+  const L = visibleLinks(p.links);
+  const hasVideo = L.some(l => /youtube\.com|youtu\.be/i.test(l.url));
+  const links = L.length ? sec(hasVideo ? 'YouTube, Interview &amp; Press Links:' : 'Related Links:', `<div class="flex flex-wrap gap-3">${L.map(linkBtn).join('')}</div>`) : '';
+  const imgs = p.images.length ? `<div class="grid sm:grid-cols-2 gap-5">${p.images.map(i => `<figure><img src="${IMG(i.file)}" data-file="${i.file}" alt="${i.caption}" loading="lazy" class="w-full rounded-xl border border-stone-200/80 bg-white" onerror="imgFallback(this)"><figcaption class="mt-2 text-xs text-stone-500 leading-5">${i.caption}<br><span class="text-stone-400">${i.file}</span></figcaption></figure>`).join('')}</div>` : '';
+  return `
+    <p class="lbl">${catLabel(p.category)}</p>
+    <h2 id="modal-title" class="mt-4 font-serif text-3xl sm:text-5xl font-light leading-[1.1] tracking-tight">${p.title}</h2>
+    <dl class="mt-10 grid sm:grid-cols-2 gap-8 border-y border-stone-200/80 py-8 text-[.98rem] leading-7">
+      <div><dt class="lbl mb-2">Role:</dt><dd class="text-stone-700">${p.role}</dd></div>
+      <div><dt class="lbl mb-2">${phil ? 'Scale &amp; Focus:' : 'Sponsor / Partners:'}</dt><dd class="text-stone-700">${phil ? p.scale : p.sponsor}</dd></div>
+    </dl>
+    ${sec('Overview:', `<p class="font-serif text-xl sm:text-2xl leading-snug text-ink">${p.brief}</p>`)}
+    ${phil ? sec('Key Portfolio &amp; Grant Oversight:', ul(p.portfolio)) : sec('Approach &amp; Methodology:', ul(p.approach))}
+    ${phil ? '' : sec('Key Insights &amp; Impact:', `<p class="inline-block text-xs font-semibold text-bronze bg-bronze/10 rounded-full px-3 py-1.5 mb-5">${p.metric}</p>${ul(p.insights)}${(p.tables || (p.table ? [p.table] : [])).map(tableHtml).join('')}${p.note ? `<p class="mt-4 text-xs italic text-stone-500">${p.note}</p>` : ''}${p.refs ? `<div class="mt-6 text-xs text-stone-500 leading-5"><p class="font-semibold mb-1">References</p>${p.refs.map(r => `<p>${r}</p>`).join('')}</div>` : ''}`)}
+    ${sec(phil ? 'Frameworks &amp; Capabilities:' : 'Frameworks:', `<div class="flex flex-wrap gap-2">${p.frameworks.map(f => `<span class="pill">${f}</span>`).join('')}</div>`)}
+    ${p.images.length ? sec('Images &amp; Visual Documentation:', imgs) : ''}
+    ${links}`;
+}
+function articleHtml(a) {
+  return `
+    <p class="lbl">${a.kicker}</p>
+    <h2 id="modal-title" class="mt-4 font-serif text-4xl sm:text-6xl font-light leading-[1.05] tracking-tight">${a.title}</h2>
+    <p class="mt-5 font-serif italic text-xl sm:text-2xl text-stone-600 leading-snug">${a.subtitle}</p>
+    <div class="mt-8 mb-2 border-t border-stone-200/80"></div>
+    <div class="article">${a.html}</div>
+    ${visibleLinks(a.links).length ? `<div class="mt-12 pt-8 border-t border-stone-200/80 flex flex-wrap gap-3">${visibleLinks(a.links).map(linkBtn).join('')}</div>` : ''}`;
+}
+function openCase(id) { const p = PORTFOLIO_DATA.find(x => x.id === id); if (p) openModal(caseHtml(p), 'case-' + id); }
+function openArticle(id) { const a = ARTICLES_DATA.find(x => x.id === id); if (a) openModal(articleHtml(a), 'article-' + id); }
+
+/* Events */
+document.addEventListener('click', e => {
+  const pl = e.target.closest('[data-play]');
+  if (pl) { pl.outerHTML = `<iframe class="w-full aspect-video rounded-xl" src="https://www.youtube-nocookie.com/embed/${pl.dataset.play}?autoplay=1&rel=0" title="TVRI World News video" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>`; return; }
+  const f = e.target.closest('.filter-btn');
+  if (f) { activeCat = f.dataset.cat; renderFilters(); renderGrid(); return; }
+  const o = e.target.closest('[data-open]');
+  if (o) { openCase(o.dataset.open); return; }
+  const a = e.target.closest('[data-article]');
+  if (a) { if (!$('#modal').classList.contains('hidden')) closeModal(); openArticle(a.dataset.article); return; }
+  if (e.target.id === 'modal-backdrop' || e.target.id === 'modal-scroll' || e.target.closest('#modal-close')) closeModal();
+});
+$('#modal-scroll').addEventListener('click', e => { if (!e.target.closest('#modal-panel')) closeModal(); });
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape' && !$('#modal').classList.contains('hidden')) closeModal();
+  if (e.key === 'Tab' && !$('#modal').classList.contains('hidden')) {
+    const f = [...$('#modal-panel').querySelectorAll('a[href],button:not([disabled])')];
+    if (!f.length) return;
+    const first = f[0], last = f[f.length - 1];
+    if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+    else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+  }
+});
+$('#menu-btn').addEventListener('click', () => {
+  const m = $('#mobile-nav'); const open = m.classList.toggle('hidden') === false;
+  $('#menu-btn').setAttribute('aria-expanded', open);
+});
+$('#mobile-nav').addEventListener('click', e => { if (e.target.tagName === 'A') $('#mobile-nav').classList.add('hidden'); });
+
+/* Init */
+renderHero(); renderSpotlights(); renderFilters(); renderGrid(); renderContact();
+$('#yr').textContent = new Date().getFullYear();
+(function () {
+  const h = location.hash.slice(1);
+  if (h.startsWith('case-')) openCase(h.slice(5));
+  else if (h.startsWith('article-')) openArticle(h.slice(8));
+})();
+/* Gentle reveal on scroll */
+document.querySelectorAll('section > div, #spotlights > article').forEach(el => el.classList.add('fade'));
+const io = new IntersectionObserver(es => es.forEach(x => { if (x.isIntersecting) { x.target.classList.add('in'); io.unobserve(x.target); } }), { threshold: .08 });
+document.querySelectorAll('.fade').forEach(el => io.observe(el));
+</script>
+</body>
+</html>
